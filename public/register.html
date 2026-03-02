@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Quiz & Certification Engine</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <div id="toast-container"></div>
+    <div class="split-layout">
+        <div class="split-left">
+            <div class="animated-bg-shape shape1"></div>
+            <div class="animated-bg-shape shape2"></div>
+            <h1>Automated Quiz Engine</h1>
+            <p>Join today to start taking quizzes and earning certifications.</p>
+        </div>
+        <div class="split-right">
+            <div class="glass-panel auth-form-container">
+                <h2>Student Registration</h2>
+                <form id="registerForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" class="form-control" required minlength="6">
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword" class="form-control" required minlength="6">
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="registerBtn">Create Account</button>
+                    <p class="text-center mt-3">
+                        <small>Already registered? <a href="/index.html">Log In</a></small>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/js/auth.js"></script>
+</body>
+
+</html>

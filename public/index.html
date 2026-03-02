@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Quiz & Certification Engine</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div id="toast-container"></div>
+    <div class="split-layout">
+        <div class="split-left">
+            <div class="animated-bg-shape shape1"></div>
+            <div class="animated-bg-shape shape2"></div>
+            <h1>Automated Quiz Engine</h1>
+            <p>Assess knowledge, track progress, and earn verifiable certifications.</p>
+        </div>
+        <div class="split-right">
+            <div class="glass-panel auth-form-container">
+                <h2>Welcome Back</h2>
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="loginBtn">Log In</button>
+                    <p class="text-center mt-3">
+                        <small>Don't have an account? <a href="/register.html">Register as Student</a></small>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/js/auth.js"></script>
+</body>
+</html>

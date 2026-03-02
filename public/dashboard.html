@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Quiz & Certification Engine</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <div id="toast-container"></div>
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <h2>QuizEngine</h2>
+            </div>
+            <nav id="sidebarNav" class="sidebar-nav">
+                <!-- Navigation links populated by dashboard.js based on role -->
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div class="page-title">
+                    <h2 id="pageTitle">Dashboard</h2>
+                </div>
+                <div class="user-profile">
+                    <span id="userNameDisplay">Welcome, User</span>
+                    <button class="btn btn-primary" style="padding: 0.5rem 1rem; width: auto; margin-left: 1rem;"
+                        onclick="window.logout()">Logout</button>
+                </div>
+            </header>
+
+            <div id="appContent">
+                <!-- Main SPA content goes here -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Modals Container -->
+    <div id="modalContainer"></div>
+
+    <script type="module" src="/js/utils.js"></script>
+    <script type="module" src="/js/auth.js"></script>
+    <script type="module" src="/js/quizzes.js"></script>
+    <script type="module" src="/js/attempts.js"></script>
+    <script type="module" src="/js/dashboard.js"></script>
+</body>
+
+</html>
