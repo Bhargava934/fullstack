@@ -31,8 +31,11 @@ router.post('/register', async (req, res) => {
 
         res.status(201).json({ message: 'Registration successful. Please log in.' });
     } catch (err) {
-        console.error(err);
-        res.status(500).json({ error: 'Server error during registration' });
+        console.error('Registration error:', err);
+        res.status(500).json({
+            error: 'Server error during registration',
+            details: err.message
+        });
     }
 });
 
@@ -66,8 +69,11 @@ router.post('/login', async (req, res) => {
 
         res.json({ message: 'Login successful', user: sessionUser });
     } catch (err) {
-        console.error(err);
-        res.status(500).json({ error: 'Server error during login' });
+        console.error('Login error:', err);
+        res.status(500).json({
+            error: 'Server error during login',
+            details: err.message
+        });
     }
 });
 
